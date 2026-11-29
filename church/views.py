@@ -31,7 +31,6 @@ class HomeView(TemplateView):
         context['weekdayMassTS'] = time.objects.get(title='Weekday Mass TS')
         context['weekdayMassMF'] = time.objects.get(title='Weekday Mass MF')
         #context['weekdayMassMWTF'] = time.objects.get(title='Weekday Mass MWTF')
-        context['weekdayExtMass'] = time.objects.get(title='Weekday Extension Mass')
         context['adorationMTWS'] = time.objects.get(title='Adoration MTWS')
         context['adorationTHF'] = time.objects.get(title='Adoration THF')
         context['confession'] = time.objects.get(title='Confession MhFr')
